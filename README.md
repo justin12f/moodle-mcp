@@ -17,7 +17,7 @@ It uses Moodle's standard Web Services API with **your own token**. It can't sub
 ## Install
 
 ```bash
-uvx --from git+https://github.com/justin12f/moodle-mcp moodle-mcp   # once the repository is public
+uvx --from git+https://github.com/justin12f/moodle-mcp moodle-mcp   # no clone needed
 # from a local clone:
 uv run --directory /path/to/moodle-mcp moodle-mcp
 ```
